@@ -12,7 +12,7 @@ I am a Web Developer living in Bangladesh. I am a fan of web design, web develop
 ✅ WordPress <br>
 ✅ JavaScript <br>
 ✅ React, NextJS <br>
-✅ NestJS <br>
+✅ NestJS (REST API) <br>
 ✅ MongoDB, PostgreSQL, MySQL <br>
 ✅ PHP <br>
 ✅ Photoshop / Adobe XD <br>
