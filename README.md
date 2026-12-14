@@ -11,5 +11,8 @@ I am a Web Developer living in Bangladesh. I am a fan of web design, web develop
 ✅ HTML5 / CSS3 / SASS / Bootstrap <br>
 ✅ WordPress <br>
 ✅ JavaScript <br>
+✅ React, NextJs <br>
+✅ NestJs <br>
+✅ MongoDB, PostgreSQL, MySQL <br>
 ✅ PHP <br>
 ✅ Photoshop / Adobe XD <br>
